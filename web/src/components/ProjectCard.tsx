@@ -6,6 +6,7 @@ import {
   Globe,
   Monitor,
   Scale,
+  Smartphone,
   Star,
   Terminal,
 } from "lucide-react";
@@ -28,6 +29,7 @@ interface ProjectCardProps {
 function PlatformIcon({ name }: { name: string }) {
   if (name === "Web") return <Globe className="h-3 w-3" />;
   if (name === "Linux") return <Terminal className="h-3 w-3" />;
+  if (name === "Android" || name === "iOS") return <Smartphone className="h-3 w-3" />;
   return <Monitor className="h-3 w-3" />;
 }
 

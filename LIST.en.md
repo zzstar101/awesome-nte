@@ -21,6 +21,11 @@
 - [nokiruy/Noki-NTE-Auto](https://github.com/nokiruy/Noki-NTE-Auto) - Python automation script collection for Neverness to Everness covering fishing, piano, combat swaps, audio-based dodge and parry, and custom scripts. (Windows)
 - [Chizukuo/NTE-auto-fish](https://github.com/Chizukuo/NTE-auto-fish) - OpenCV- and MSS-based auto-fishing assistant for Neverness to Everness with a live control panel, resolution adaptation and tunable PID controls. (MIT · Windows)
 - [M1ST0R/hethereau-hobbies-tool](https://github.com/M1ST0R/hethereau-hobbies-tool) - Modular Neverness to Everness hobby automation toolkit whose first module automates the Owner's Selection loop with OCR and window-bound input. (MIT · Windows/Linux)
+- [alphaply/cloud-nte-script](https://github.com/alphaply/cloud-nte-script) - Browser-automation and local-vision multi-account WebUI for Cloud Neverness to Everness, managing cloud playtime, weekly schedules, remote CAPTCHA takeover and session recordings. (Windows/Linux/macOS/Web)
+- [wly0629/yihuan-autofish-android](https://github.com/wly0629/yihuan-autofish-android) - Native Android auto-fishing app for Neverness to Everness built with OpenCV template matching and AccessibilityService without root, ADB or a PC. (Android)
+- [Robin512272/YihuanMintAssistant](https://github.com/Robin512272/YihuanMintAssistant) - Android daily automation assistant for Neverness to Everness using Shizuku virtual display, AccessibilityService screenshots and offline Chinese OCR across six servers. (MIT · Android)
+- [Gloaming02/nte-rhythm-auto](https://github.com/Gloaming02/nte-rhythm-auto) - Screen-capture auto-player for Neverness to Everness's Super Sound rhythm minigame using WGC/DXGI capture and OpenCV HSV note detection to simulate D/F/J/K keys. (Windows)
+- [baiwanbaihe/NTE-Hammer](https://github.com/baiwanbaihe/NTE-Hammer) - Lightweight Windows desktop auto-bidding client for Neverness to Everness's Pearl Auction using screen vision and foreground input simulation without memory injection. (Windows)
 
 ## Calculators & Planners
 
@@ -33,7 +38,6 @@
 ## Data & Analytics
 
 - [Anong0u0/NTE_Gacha_Exporter](https://github.com/Anong0u0/NTE_Gacha_Exporter) - Gacha history analysis and export tool for NTE, supporting multiple banners and tracker-ready JSON output. (MIT)
-- [AixLnyt/NTE-Network-Traffic-Analysis](https://github.com/AixLnyt/NTE-Network-Traffic-Analysis) - Wireshark-based traffic analysis and reverse-engineering research, documenting NTE servers, domains, TLS and protocol behavior.
 - [laipz8200/yihuan-cat-kiosk-stats](https://github.com/laipz8200/yihuan-cat-kiosk-stats) - Tampermonkey userscript that summarizes spending, income, profit and ROI for the Neverness to Everness Midnight Cat Kiosk event with charts. (GPL-3.0 · Web)
 
 ## Assets & Datamining
@@ -66,3 +70,4 @@
 - [loyal37/NTE-Bridge](https://github.com/loyal37/NTE-Bridge) - Blender-to-Unreal Engine bridge for Neverness to Everness character modding, covering asset discovery, material replacement, export and pak packaging. (Windows)
 - [xyxyx718/NTEminiMapAlwaysUp](https://github.com/xyxyx718/NTEminiMapAlwaysUp) - Screen-capture tool that keeps the Neverness to Everness minimap arrow pointing up by overlaying a rotated minimap through a click-through window. (MIT · Windows)
 - [nerv-base/Oddward](https://github.com/nerv-base/Oddward) - Unofficial Windows launcher for the official Neverness to Everness China client, with game download, verification and updates plus account management, gacha records and daily check-ins. (GPL-3.0 · Windows)
+- [chaly27yhy/nte-rag](https://github.com/chaly27yhy/nte-rag) - Unofficial Chinese RAG knowledge assistant for Neverness to Everness characters, arc discs and CN announcements with local offline search, source citations and optional LLM synthesis. (MIT · Windows)

@@ -41,6 +41,12 @@
     },
     "repository": "https://github.com/BnanZ0/ok-nte",
     "logo": "https://raw.githubusercontent.com/BnanZ0/ok-nte/main/icons/icon.png",
+    "website": [
+      {
+        "provider": "Custom",
+        "url": "https://ok-script.com/ok-nte/"
+      }
+    ],
     "author": {
       "name": "BnanZ0",
       "url": "https://github.com/BnanZ0"
@@ -191,27 +197,6 @@
     "addedAt": "2026-09-10"
   },
   {
-    "id": 12,
-    "name": "AixLnyt/NTE-Network-Traffic-Analysis",
-    "description": {
-      "zh-CN": "基于 Wireshark 的异环流量研究与逆向分析，记录服务器、域名、TLS 与协议行为。",
-      "en-US": "Wireshark-based traffic analysis and reverse-engineering research, documenting NTE servers, domains, TLS and protocol behavior."
-    },
-    "repository": "https://github.com/AixLnyt/NTE-Network-Traffic-Analysis",
-    "author": {
-      "name": "AixLnyt",
-      "url": "https://github.com/AixLnyt"
-    },
-    "category": "Data",
-    "tags": [
-      "Reverse-Engineering",
-      "Network",
-      "Research"
-    ],
-    "status": "active",
-    "addedAt": "2026-09-10"
-  },
-  {
     "id": 13,
     "name": "Waifus-Grace/NTE_Assets",
     "description": {
@@ -283,6 +268,12 @@
     },
     "repository": "https://github.com/LyraVoid/NTE-Compass",
     "logo": "https://raw.githubusercontent.com/LyraVoid/NTE-Compass/main/public/favicon.png",
+    "website": [
+      {
+        "provider": "Custom",
+        "url": "https://nte.mysqil.com/"
+      }
+    ],
     "author": {
       "name": "LyraVoid",
       "url": "https://github.com/LyraVoid"
@@ -375,6 +366,12 @@
     },
     "repository": "https://github.com/bcheung98/irminsul-gg",
     "logo": "https://assets.irminsul.gg/v2/_common/logo/logo_red.png",
+    "website": [
+      {
+        "provider": "Custom",
+        "url": "https://irminsul.gg/"
+      }
+    ],
     "author": {
       "name": "bcheung98",
       "url": "https://github.com/bcheung98"
@@ -401,6 +398,12 @@
     },
     "repository": "https://github.com/PaoloESAN/gacha-setup",
     "logo": "https://raw.githubusercontent.com/PaoloESAN/gacha-setup/main/docs/public/favicon.svg",
+    "website": [
+      {
+        "provider": "Cloudflare Pages",
+        "url": "https://gacha-setup.pages.dev"
+      }
+    ],
     "author": {
       "name": "PaoloESAN",
       "url": "https://github.com/PaoloESAN"
@@ -424,6 +427,12 @@
     },
     "repository": "https://github.com/Jed556/AutoMidiPlayer",
     "logo": "https://raw.githubusercontent.com/Jed556/AutoMidiPlayer/main/public/logo.png",
+    "website": [
+      {
+        "provider": "GitHub Pages",
+        "url": "https://jed556.github.io/AutoMidiPlayer"
+      }
+    ],
     "author": {
       "name": "Jed556",
       "url": "https://github.com/Jed556"
@@ -836,6 +845,12 @@
     },
     "repository": "https://github.com/nerv-base/Oddward",
     "logo": "https://raw.githubusercontent.com/nerv-base/Oddward/main/internal/branding/icon.svg",
+    "website": [
+      {
+        "provider": "Custom",
+        "url": "https://oddward.org"
+      }
+    ],
     "author": {
       "name": "nerv-base",
       "url": "https://github.com/nerv-base"
@@ -852,5 +867,170 @@
     ],
     "status": "active",
     "addedAt": "2026-11-23"
+  },
+  {
+    "id": 43,
+    "name": "alphaply/cloud-nte-script",
+    "description": {
+      "zh-CN": "基于浏览器自动化与本地视觉识别的云异环多账号控制面板，支持云时长管理、每周定时计划、远程验证码接管与录像日志导出。",
+      "en-US": "Browser-automation and local-vision multi-account WebUI for Cloud Neverness to Everness, managing cloud playtime, weekly schedules, remote CAPTCHA takeover and session recordings."
+    },
+    "repository": "https://github.com/alphaply/cloud-nte-script",
+    "website": [
+      {
+        "provider": "Netlify",
+        "url": "https://cloudnte.netlify.app/"
+      }
+    ],
+    "author": {
+      "name": "alphaply",
+      "url": "https://github.com/alphaply"
+    },
+    "category": "Automation",
+    "tags": [
+      "Automation",
+      "Cloud-Gaming",
+      "Multi-Account",
+      "WebUI"
+    ],
+    "platform": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Web"
+    ],
+    "status": "active",
+    "addedAt": "2027-01-02"
+  },
+  {
+    "id": 44,
+    "name": "wly0629/yihuan-autofish-android",
+    "description": {
+      "zh-CN": "面向异环手游的原生 Android 自动钓鱼应用，基于 OpenCV 模板匹配与无障碍服务实现，免 Root、免 ADB、免电脑。",
+      "en-US": "Native Android auto-fishing app for Neverness to Everness built with OpenCV template matching and AccessibilityService without root, ADB or a PC."
+    },
+    "repository": "https://github.com/wly0629/yihuan-autofish-android",
+    "author": {
+      "name": "wly0629",
+      "url": "https://github.com/wly0629"
+    },
+    "category": "Automation",
+    "tags": [
+      "Automation",
+      "Fishing",
+      "Android",
+      "Computer-Vision"
+    ],
+    "platform": [
+      "Android"
+    ],
+    "status": "active",
+    "addedAt": "2027-01-02"
+  },
+  {
+    "id": 45,
+    "name": "Robin512272/YihuanMintAssistant",
+    "description": {
+      "zh-CN": "基于 Shizuku 虚拟屏、无障碍截图与离线中文 OCR 的异环安卓日常自动化助手，支持六大区服后台自动清日常与领奖。",
+      "en-US": "Android daily automation assistant for Neverness to Everness using Shizuku virtual display, AccessibilityService screenshots and offline Chinese OCR across six servers."
+    },
+    "repository": "https://github.com/Robin512272/YihuanMintAssistant",
+    "author": {
+      "name": "Robin512272",
+      "url": "https://github.com/Robin512272"
+    },
+    "category": "Automation",
+    "tags": [
+      "Automation",
+      "Android",
+      "OCR"
+    ],
+    "license": "MIT",
+    "platform": [
+      "Android"
+    ],
+    "status": "active",
+    "addedAt": "2027-01-02"
+  },
+  {
+    "id": 46,
+    "name": "Gloaming02/nte-rhythm-auto",
+    "description": {
+      "zh-CN": "针对异环「超强音」音游玩法的自动按键工具，通过 WGC/DXGI 窗口截图与 OpenCV HSV 判定线识别模拟 D/F/J/K 按键。",
+      "en-US": "Screen-capture auto-player for Neverness to Everness's Super Sound rhythm minigame using WGC/DXGI capture and OpenCV HSV note detection to simulate D/F/J/K keys."
+    },
+    "repository": "https://github.com/Gloaming02/nte-rhythm-auto",
+    "author": {
+      "name": "Gloaming02",
+      "url": "https://github.com/Gloaming02"
+    },
+    "category": "Automation",
+    "tags": [
+      "Automation",
+      "Rhythm",
+      "Computer-Vision"
+    ],
+    "platform": [
+      "Windows"
+    ],
+    "status": "active",
+    "addedAt": "2027-01-02"
+  },
+  {
+    "id": 47,
+    "name": "baiwanbaihe/NTE-Hammer",
+    "description": {
+      "zh-CN": "面向异环「真珠场」的轻量化自动竞拍桌面客户端，仅通过屏幕视觉识别与前台键鼠模拟出价，无内存读写或进程注入。",
+      "en-US": "Lightweight Windows desktop auto-bidding client for Neverness to Everness's Pearl Auction using screen vision and foreground input simulation without memory injection."
+    },
+    "repository": "https://github.com/baiwanbaihe/NTE-Hammer",
+    "logo": "https://raw.githubusercontent.com/baiwanbaihe/NTE-Hammer/main/assets/app.ico",
+    "author": {
+      "name": "baiwanbaihe",
+      "url": "https://github.com/baiwanbaihe"
+    },
+    "category": "Automation",
+    "tags": [
+      "Automation",
+      "Auction",
+      "Computer-Vision"
+    ],
+    "platform": [
+      "Windows"
+    ],
+    "status": "active",
+    "addedAt": "2027-01-02"
+  },
+  {
+    "id": 48,
+    "name": "chaly27yhy/nte-rag",
+    "description": {
+      "zh-CN": "异环非官方中文 RAG 知识问答助手，内置角色、弧盘与国服公告本地知识库，支持来源核对及接入本地或云端大模型。",
+      "en-US": "Unofficial Chinese RAG knowledge assistant for Neverness to Everness characters, arc discs and CN announcements with local offline search, source citations and optional LLM synthesis."
+    },
+    "repository": "https://github.com/chaly27yhy/nte-rag",
+    "logo": "https://raw.githubusercontent.com/chaly27yhy/nte-rag/main/assets/icon.ico",
+    "website": [
+      {
+        "provider": "GitHub Pages",
+        "url": "https://chaly27yhy.github.io/nte-rag/"
+      }
+    ],
+    "author": {
+      "name": "chaly27yhy",
+      "url": "https://github.com/chaly27yhy"
+    },
+    "category": "Tools",
+    "tags": [
+      "RAG",
+      "AI",
+      "Database"
+    ],
+    "license": "MIT",
+    "platform": [
+      "Windows"
+    ],
+    "status": "active",
+    "addedAt": "2027-01-02"
   }
 ]

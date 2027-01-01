@@ -21,6 +21,11 @@
 - [nokiruy/Noki-NTE-Auto](https://github.com/nokiruy/Noki-NTE-Auto) - 面向异环的 Python 自动化脚本合集，支持钓鱼、钢琴、战斗速切、音频检测闪避与弹刀以及自定义脚本。(Windows)
 - [Chizukuo/NTE-auto-fish](https://github.com/Chizukuo/NTE-auto-fish) - 基于 OpenCV 与 MSS 的异环自动钓鱼助手，提供实时状态面板、分辨率自适应和可调的 PID 控制参数。(MIT · Windows)
 - [M1ST0R/hethereau-hobbies-tool](https://github.com/M1ST0R/hethereau-hobbies-tool) - 模块化的异环爱好活动自动化工具箱，首个模块通过 OCR 与窗口输入自动完成店长特供循环。(MIT · Windows/Linux)
+- [alphaply/cloud-nte-script](https://github.com/alphaply/cloud-nte-script) - 基于浏览器自动化与本地视觉识别的云异环多账号控制面板，支持云时长管理、每周定时计划、远程验证码接管与录像日志导出。(Windows/Linux/macOS/Web)
+- [wly0629/yihuan-autofish-android](https://github.com/wly0629/yihuan-autofish-android) - 面向异环手游的原生 Android 自动钓鱼应用，基于 OpenCV 模板匹配与无障碍服务实现，免 Root、免 ADB、免电脑。(Android)
+- [Robin512272/YihuanMintAssistant](https://github.com/Robin512272/YihuanMintAssistant) - 基于 Shizuku 虚拟屏、无障碍截图与离线中文 OCR 的异环安卓日常自动化助手，支持六大区服后台自动清日常与领奖。(MIT · Android)
+- [Gloaming02/nte-rhythm-auto](https://github.com/Gloaming02/nte-rhythm-auto) - 针对异环「超强音」音游玩法的自动按键工具，通过 WGC/DXGI 窗口截图与 OpenCV HSV 判定线识别模拟 D/F/J/K 按键。(Windows)
+- [baiwanbaihe/NTE-Hammer](https://github.com/baiwanbaihe/NTE-Hammer) - 面向异环「真珠场」的轻量化自动竞拍桌面客户端，仅通过屏幕视觉识别与前台键鼠模拟出价，无内存读写或进程注入。(Windows)
 
 ## 数值计算与规划
 
@@ -33,7 +38,6 @@
 ## 数据与统计
 
 - [Anong0u0/NTE_Gacha_Exporter](https://github.com/Anong0u0/NTE_Gacha_Exporter) - 异环抽卡记录分析与导出工具，支持多个卡池，输出可追踪的 JSON。(MIT)
-- [AixLnyt/NTE-Network-Traffic-Analysis](https://github.com/AixLnyt/NTE-Network-Traffic-Analysis) - 基于 Wireshark 的异环流量研究与逆向分析，记录服务器、域名、TLS 与协议行为。
 - [laipz8200/yihuan-cat-kiosk-stats](https://github.com/laipz8200/yihuan-cat-kiosk-stats) - 异环午夜猫刊亭活动统计油猴脚本，按日汇总消费、收入、盈亏与回报率并绘制趋势图。(GPL-3.0 · Web)
 
 ## 资源与数据挖掘
@@ -66,3 +70,4 @@
 - [loyal37/NTE-Bridge](https://github.com/loyal37/NTE-Bridge) - 连接 Blender 与虚幻引擎的异环角色 Mod 制作桥，支持资产识别、材质替换、导出与 pak 打包。(Windows)
 - [xyxyx718/NTEminiMapAlwaysUp](https://github.com/xyxyx718/NTEminiMapAlwaysUp) - 让异环小地图箭头始终朝上的屏幕捕获工具，通过鼠标穿透覆盖层显示旋转后的小地图。(MIT · Windows)
 - [nerv-base/Oddward](https://github.com/nerv-base/Oddward) - 面向《异环》国服官方渠道的 Windows 非官方启动器，支持游戏下载、校验与更新，并集成账号管理、抽卡记录和每日签到。(GPL-3.0 · Windows)
+- [chaly27yhy/nte-rag](https://github.com/chaly27yhy/nte-rag) - 异环非官方中文 RAG 知识问答助手，内置角色、弧盘与国服公告本地知识库，支持来源核对及接入本地或云端大模型。(MIT · Windows)

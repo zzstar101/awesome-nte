@@ -14,7 +14,7 @@
   <a href="https://zzstar101.github.io/awesome-nte/?lang=en"><img src="https://img.shields.io/badge/Website-zzstar101.github.io/awesome--nte-FF2E7E?labelColor=171824" alt="Online Website"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-3CF0DE?labelColor=171824" alt="License"></a>
   <!-- PROJECTS_COUNT_START -->
-  <img src="https://img.shields.io/badge/projects-35-FFD92E?label=Projects&labelColor=171824" alt="Projects">
+  <img src="https://img.shields.io/badge/projects-40-FFD92E?label=Projects&labelColor=171824" alt="Projects">
   <!-- PROJECTS_COUNT_END -->
 </p>
 
